@@ -177,3 +177,5 @@ test_output/*
 mlruns/*
 config.bat
 node_modules
+
+.env
